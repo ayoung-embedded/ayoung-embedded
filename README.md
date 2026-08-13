@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello! 👋
 
 <!--
 **ayoung-embedded/ayoung-embedded** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
